@@ -23,17 +23,30 @@ redirect_from:
 Master’s studies in {{ graduate.subject }} (discipline code {{ graduate.discipline_code }}), {{ graduate.years }} (planned)
 
 **Southeast University** · Nanjing, China  
-B.S. in Mathematics, 2023–2027 (expected)  
-GPA 3.22
+School of Mathematics · B.S. in Information and Computing Science (Strong Foundation Program)  
+2023–2027 (expected)
 
-**University of California, Berkeley** · Berkeley, California  
+**University of California, Berkeley Extension** · Berkeley, California  
 Berkeley International Study Program (BISP), exchange semester, August–December 2025  
-GPA 3.33  
-Selected coursework includes MATH 55 (Discrete Mathematics), MATH 126 (Introduction to Partial Differential Equations), and STAT 150 (Stochastic Processes).
+Selected coursework includes MATH XB55 (Discrete Mathematics), MATH XB126 (Introduction to Partial Differential Equations), and STAT XB150 (Stochastic Processes).
 
 ## Research
 
-**Undergraduate thesis** · Radar signal processing (in progress)
+**Undergraduate thesis, in progress** · Applications of Fractional Calculus to Vessel Detection Using Shore-Based Radar  
+<span lang="zh-Hans">分数阶微积分在岸基雷达船舶检测中的应用研究</span>  
+Investigating when fractional-order methods may help detect vessels in shore-based radar data.
+
+**Student Research Training Program (SRTP)** · Southeast University, 2025  
+Project on a fractional-order extreme learning machine for traffic flow prediction.
+
+## Selected honors
+
+- Third Prize, Mathematics Category A, Jiangsu preliminary round of the 16th Chinese Mathematics Competition, 2024.
+
+## Selected experience and service
+
+- **Southeast University Network and Information Center**, 2024–2025. Contributed to low-code platform development, workflow testing, and user documentation.
+- **Volunteer liaison**, 8th APEC Human Resources Development Ministerial Meeting, Nanjing, 2026. Supported the Chilean delegation.
 
 ## Qualifications
 
