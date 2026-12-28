@@ -1,0 +1,50 @@
+name: Check website
+
+on:
+  pull_request:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.3'
+          bundler-cache: true
+      - name: Build with Jekyll
+        env:
+          JEKYLL_ENV: production
+        run: bundle exec jekyll build --safe
+      - name: Check published pages and CV redirects
+        run: |
+          bundle exec ruby -r nokogiri <<'RUBY'
+          def page(path)
+            Nokogiri::HTML(File.read("_site/#{path}"))
+          end
+
+          home = page("index.html")
+          cv = page("cv/index.html")
+          abort "Home is missing a link to the CV" unless home.css("main a, #main a").any? { |a| a["href"] == "/cv/" }
+          abort "Public CV is missing education" unless cv.css("h2").any? { |h| h.text.strip == "Education" }
+          abort "CV print stylesheet is missing" unless cv.at_css('link[media="print"][href="/assets/css/cv-print.css"]')
+          abort "CV print stylesheet was not built" unless File.file?("_site/assets/css/cv-print.css")
+
+          %w[resume resume/ cv-json/ resume-json resume-json/].each do |route|
+            path = route.end_with?("/") ? "#{route}index.html" : "#{route}.html"
+            target = page(path).at_css('link[rel="canonical"]')&.[]("href")
+            abort "Invalid redirect: #{path}" unless target&.end_with?("/cv/")
+          end
+
+          %w[publications/index.html talks/index.html teaching/index.html portfolio/index.html files/paper1.pdf].each do |path|
+            abort "Template example was published: #{path}" if File.exist?("_site/#{path}")
+          end
+          RUBY

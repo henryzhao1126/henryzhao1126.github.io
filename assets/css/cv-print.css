@@ -1,0 +1,45 @@
+@page {
+  margin: 16mm;
+}
+
+html,
+body {
+  background: #fff !important;
+  color: #000 !important;
+}
+
+body {
+  padding: 0 !important;
+  font-size: 11pt !important;
+}
+
+.masthead,
+.sidebar,
+.page__footer,
+.page__share,
+.page__related {
+  display: none !important;
+}
+
+#main,
+.page,
+.page__inner-wrap {
+  float: none !important;
+  width: auto !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.page__content a {
+  color: inherit !important;
+}
+
+.page__title {
+  font-size: 18pt !important;
+}
+
+.page__content h2 {
+  font-size: 13pt !important;
+  break-after: avoid;
+}
