@@ -10,10 +10,13 @@ redirect_from:
 
 <span lang="zh-Hans">赵信涵</span>
 
-I study mathematics at Southeast University in Nanjing. In fall 2025, I spent a semester at the University of California, Berkeley as an exchange student through the Berkeley International Study Program (BISP).
+{% assign graduate = site.data.graduate_study %}
+I am an undergraduate mathematics student at Southeast University in Nanjing. In fall 2025, I studied at the University of California, Berkeley as an exchange student through the Berkeley International Study Program (BISP).
+
+I plan to pursue a master’s degree in {{ graduate.subject }} (discipline code {{ graduate.discipline_code }}) at {{ graduate.institution }} ({{ graduate.years }}, expected).
 
 ## Academic interests
 
-I am interested in radar signal processing and the mathematics behind it. My coursework includes discrete mathematics, partial differential equations, and stochastic processes.
+My undergraduate thesis work focuses on radar signal processing. My coursework includes discrete mathematics, partial differential equations, and stochastic processes.
 
 [View my CV]({{ '/cv/' | relative_url }}){: .btn .btn--primary }

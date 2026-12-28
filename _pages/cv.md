@@ -18,6 +18,10 @@ redirect_from:
 
 ## Education
 
+{% assign graduate = site.data.graduate_study %}
+**{{ graduate.institution }}** · Nanjing, China  
+Master’s studies in {{ graduate.subject }} (discipline code {{ graduate.discipline_code }}), {{ graduate.years }} (planned)
+
 **Southeast University** · Nanjing, China  
 B.S. in Mathematics, 2023–2027 (expected)  
 GPA 3.22
@@ -26,6 +30,10 @@ GPA 3.22
 Berkeley International Study Program (BISP), exchange semester, August–December 2025  
 GPA 3.33  
 Selected coursework includes MATH 55 (Discrete Mathematics), MATH 126 (Introduction to Partial Differential Equations), and STAT 150 (Stochastic Processes).
+
+## Research
+
+**Undergraduate thesis** · Radar signal processing (in progress)
 
 ## Qualifications
 
