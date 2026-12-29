@@ -1,23 +1,25 @@
 # 赵信涵 · 个人网站与简历
 
-[个人网站](https://henryzhao1126.github.io/) · [在线简历](https://henryzhao1126.github.io/cv/)
+[英文首页](https://henryzhao1126.github.io/) · [中文首页](https://henryzhao1126.github.io/zh/) · [英文简历](https://henryzhao1126.github.io/cv/) · [中文简历](https://henryzhao1126.github.io/zh/cv/)
 
-## 在 GitHub 网页上更新
+## 更新内容
 
-| 想更新的内容 | 打开的文件 |
+| 内容 | 文件 |
 | --- | --- |
-| 首页介绍、研究兴趣 | [`_pages/about.md`](_pages/about.md) |
-| 硕士计划（首页和简历共用） | [`_data/graduate_study.yml`](_data/graduate_study.yml) |
-| 其他教育经历、项目、技能 | [`_pages/cv.md`](_pages/cv.md) |
-| 头像、侧栏简介、GitHub 账号 | [`_config.yml`](_config.yml) 的 `author` 部分 |
-| 顶部菜单 | [`_data/navigation.yml`](_data/navigation.yml) |
+| 双语介绍、教育经历、科研与课程项目、荣誉、社会实践、技能 | [`_data/profile.yml`](_data/profile.yml) |
+| 两种语言的硕士计划、学科代码与年份 | [`_data/graduate_study.yml`](_data/graduate_study.yml) |
+| 头像和 GitHub 账号 | [`_config.yml`](_config.yml) 的 `author` |
+| 页面标题、搜索摘要、网址和旧地址跳转 | [英文首页](_pages/about.md)、[中文首页](_pages/zh.md)、[英文简历](_pages/cv.md)、[中文简历](_pages/cv-zh.md) |
+| 四页共用模板与导航 | [`_layouts/profile.html`](_layouts/profile.html) |
+| 屏幕和打印样式 | [网页样式](assets/css/profile.css)、[打印样式](assets/css/cv-print.css) |
 
-1. 打开要改的文件，点右上角的铅笔。页面最上方两个 `---` 之间是 Jekyll 配置，正文从第二个 `---` 后开始。
-2. 编辑正文，用 **Preview** 看 Markdown。点 **Commit changes**，选择新建分支并提交，再打开 Pull Request。
-3. 在 Pull Request 的 **Files changed** 核对内容。合并到 `master` 后，到 **Actions** 查看 Pages 发布进度。仓库的 **Settings → Pages** 可查看发布来源。按分支发布时，应选 `master` 和 `/ (root)`。
-4. 发布完成后打开首页及 `/cv/`。要存简历 PDF，打开简历并按 `⌘P`（Mac）或 `Ctrl+P`（Windows），在打印窗口选择 **存储为 PDF**，需要时关闭浏览器页眉和页脚。
+首页文案按 `en` 和 `zh` 分组。简历每项都要填写 `en` 和 `zh`，两种语言共用同一日期和排列顺序。年份、日期和学科代码用引号括起来。文字包含英文冒号和空格时，请用引号包住整段。发布前核对两种语言，避免提交私人信息或带有定位数据的照片。
 
-简历正文维护在 `_pages/cv.md`，硕士计划从 `_data/graduate_study.yml` 读取。旧版 `/resume`、`/cv-json/` 和 `/resume-json` 会跳转到 `/cv/`。本仓库和网站均可公开访问，提交前请检查公开内容。
+## 发布和打印
+
+在 GitHub 上编辑后可新建分支并发起 Pull Request。在 **Files changed** 中核对改动，合并到 `master` 后查看 **Actions** 中的构建与部署结果。仓库的 **Settings → Pages** 可查看发布来源。
+
+打开任一简历页，点击打印按钮或按 `⌘P`（Mac）或 `Ctrl+P`（Windows），选择 A4、保存为 PDF，并关闭浏览器页眉和页脚。旧地址 `/resume`、`/cv-json/` 和 `/resume-json` 仍跳到英文简历。
 
 ## 在本地预览
 

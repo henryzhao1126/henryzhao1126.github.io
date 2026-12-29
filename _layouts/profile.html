@@ -1,0 +1,157 @@
+---
+---
+{% assign lang = page.lang %}
+{% assign profile = site.data.profile %}
+{% assign t = profile[lang] %}
+{% assign grad = site.data.graduate_study %}
+{% assign english = '/' %}
+{% if page.section == 'cv' %}{% assign english = '/cv/' %}{% endif %}
+{% assign chinese = english | prepend: '/zh' %}
+{% if lang == 'zh' %}
+  {% assign home = '/zh/' %}
+  {% assign other = english %}
+{% else %}
+  {% assign home = '/' %}
+  {% assign other = chinese %}
+{% endif %}
+{% assign cv = home | append: 'cv/' %}
+<!doctype html>
+<html lang="{% if lang == 'zh' %}zh-Hans{% else %}en{% endif %}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | escape }}</title>
+  <meta name="description" content="{{ page.description | escape }}">
+  <meta name="author" content="{{ t.name }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <link rel="alternate" hreflang="en" href="{{ english | absolute_url }}">
+  <link rel="alternate" hreflang="zh-Hans" href="{{ chinese | absolute_url }}">
+  <link rel="alternate" hreflang="x-default" href="{{ english | absolute_url }}">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="{{ page.title | escape }}">
+  <meta property="og:description" content="{{ page.description | escape }}">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta property="og:locale" content="{% if lang == 'zh' %}zh_CN{% else %}en_US{% endif %}">
+  <link rel="icon" href="{{ '/images/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ '/assets/css/profile.css' | relative_url }}">
+  {% if page.section == 'cv' %}
+  <link rel="stylesheet" media="print" href="{{ '/assets/css/cv-print.css' | relative_url }}">
+  {% endif %}
+  <script>
+    try {
+      const theme = localStorage.getItem('profile-theme');
+      if (theme) document.documentElement.dataset.theme = theme;
+    } catch {}
+  </script>
+</head>
+<body class="{{ page.section }}">
+  <a class="skip" href="#main">{{ t.skip }}</a>
+  <header class="top">
+    <nav aria-label="{{ t.menu }}">
+      <a class="brand" href="{{ home | relative_url }}">{{ t.name }}</a>
+      <a href="{{ home | relative_url }}"{% if page.section == 'home' %} aria-current="page"{% endif %}>{{ t.home }}</a>
+      <a href="{{ cv | relative_url }}"{% if page.section == 'cv' %} aria-current="page"{% endif %}>{{ t.cv }}</a>
+      {% if lang == 'zh' %}
+      <a class="switch" lang="en" hreflang="en" href="{{ other | relative_url }}">English</a>
+      {% else %}
+      <a class="switch" lang="zh-Hans" hreflang="zh-Hans" href="{{ other | relative_url }}">中文</a>
+      {% endif %}
+      <button hidden id="theme" type="button" aria-label="{{ t.mode }}" title="{{ t.mode }}">
+        <svg aria-hidden="true" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18Z" fill="currentColor"/></svg>
+      </button>
+    </nav>
+  </header>
+  <main id="main">
+    {% if page.section == 'home' %}
+    <aside>
+      <img src="{{ site.author.avatar | prepend: '/images/' | relative_url }}" width="240" height="240" alt="{{ t.name }}" fetchpriority="high">
+      <div class="affiliation">
+        <strong>{{ t.institution }}</strong>
+        <span>{{ t.school }}</span>
+        <span>{{ t.city }}</span>
+        <a rel="me" href="https://github.com/{{ site.author.github }}">GitHub <svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M2 10L10 2M3 2h7v7"/></svg></a>
+      </div>
+    </aside>
+    <article>
+      <h1>{{ t.name }} <small lang="{% if lang == 'zh' %}en{% else %}zh-Hans{% endif %}">{{ t.alternate }}</small></h1>
+      <p>{{ t.intro }}</p>
+      <p>{% if lang == 'zh' %}我计划于 {{ grad.years }} 年在{{ grad.institution_zh }}攻读{{ grad.subject_zh }}硕士学位（学科代码 {{ grad.discipline_code }}）。{% else %}I plan to pursue a master’s degree in {{ grad.subject }} (discipline code {{ grad.discipline_code }}) at {{ grad.institution }} from {{ grad.years | replace: '–', ' to ' }}.{% endif %}</p>
+      <a class="action" href="{{ cv | relative_url }}">{{ t.open_cv }} <span aria-hidden="true">→</span></a>
+      <h2>{{ t.research }}</h2>
+      <p class="question">{{ t.question }}</p>
+      <p>{{ t.thesis }}</p>
+      <p>{{ t.interests }}</p>
+      <h2>{{ t.beyond }}</h2>
+      <p>{{ t.service }}</p>
+    </article>
+    {% else %}
+    <header class="cv-head">
+      <div>
+        <h1>{{ t.name }} <small lang="{% if lang == 'zh' %}en{% else %}zh-Hans{% endif %}">{{ t.alternate }}</small></h1>
+        <p>{{ t.institution }} · {{ t.school }} · {{ t.city }} · <a rel="me" href="https://github.com/{{ site.author.github }}">github.com/{{ site.author.github }}</a></p>
+      </div>
+      <button hidden id="print" class="action" type="button">{{ t.print }}</button>
+    </header>
+    <section id="education">
+      <h2>{{ t.education }}</h2>
+      <ul>
+        <li>
+          <span class="date">{{ grad.years }}</span>
+          <div>
+            {% if lang == 'zh' %}
+            <strong>{{ grad.institution_zh }} · {{ grad.subject_zh }}硕士（{{ t.planned }}）</strong>
+            <p>{{ t.city }} · 学科代码 {{ grad.discipline_code }}</p>
+            {% else %}
+            <strong>{{ grad.institution }} · Master’s in {{ grad.subject }} ({{ t.planned }})</strong>
+            <p>{{ t.city }} · Discipline code {{ grad.discipline_code }}</p>
+            {% endif %}
+          </div>
+        </li>
+        {% for item in profile.education %}
+        <li><span class="date">{{ item.date }}</span><div><strong>{{ item[lang] | escape }}</strong><p>{{ item.detail[lang] | escape }}</p></div></li>
+        {% endfor %}
+      </ul>
+    </section>
+    {% for group in profile.sections %}
+    <section id="{{ group.id }}">
+      <h2>{{ group[lang] | escape }}</h2>
+      <ul>
+        {% for item in group.entries %}
+        <li>
+          {% if item.date %}<span class="date">{{ item.date[lang] | default: item.date }}</span>{% endif %}
+          {% if item.detail %}
+          <div><strong>{{ item[lang] | escape }}</strong><p>{{ item.detail[lang] | escape }}</p></div>
+          {% else %}
+          <div>{{ item[lang] | escape }}</div>
+          {% endif %}
+        </li>
+        {% endfor %}
+      </ul>
+    </section>
+    {% endfor %}
+    {% endif %}
+    {{ content }}
+  </main>
+  <footer>
+    <span>© {{ site.time | date: '%Y' }} {{ t.name }}</span>
+    <a href="{{ home | relative_url }}">{{ t.home }}</a>
+    <a href="{{ cv | relative_url }}">{{ t.cv }}</a>
+    <a href="{{ '/sitemap.xml' | relative_url }}">{{ t.sitemap }}</a>
+  </footer>
+  <script>
+    const root = document.documentElement;
+    const toggle = document.getElementById('theme');
+    toggle.hidden = false;
+    toggle.onclick = () => {
+      const dark = root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+      root.dataset.theme = dark ? 'light' : 'dark';
+      try { localStorage.setItem('profile-theme', root.dataset.theme); } catch {}
+    };
+    const printButton = document.getElementById('print');
+    if (printButton) {
+      printButton.hidden = false;
+      printButton.onclick = () => window.print();
+    }
+  </script>
+</body>
+</html>

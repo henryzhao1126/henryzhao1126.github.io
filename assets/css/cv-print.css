@@ -1,45 +1,22 @@
-@page {
-  margin: 16mm;
+@page { size: A4; margin: 13mm 15mm; }
+:root, :root[data-theme], :root:not([data-theme="light"]) {
+  color-scheme: light;
+  --paper: white;
+  --ink: black;
+  --body: #171717;
+  --muted: #333;
+  --line: #999;
+  --accent: #143d42;
 }
-
-html,
-body {
-  background: #fff !important;
-  color: #000 !important;
-}
-
-body {
-  padding: 0 !important;
-  font-size: 11pt !important;
-}
-
-.masthead,
-.sidebar,
-.page__footer,
-.page__share,
-.page__related {
-  display: none !important;
-}
-
-#main,
-.page,
-.page__inner-wrap {
-  float: none !important;
-  width: auto !important;
-  max-width: none !important;
-  margin: 0 !important;
-  padding: 0 !important;
-}
-
-.page__content a {
-  color: inherit !important;
-}
-
-.page__title {
-  font-size: 18pt !important;
-}
-
-.page__content h2 {
-  font-size: 13pt !important;
-  break-after: avoid;
-}
+.top, .skip, footer, button { display: none !important; }
+.cv main { width: 100%; margin: 0; max-width: none; font-size: 9.5pt; line-height: 1.22; }
+.cv-head { display: block; }
+h1 { font-size: 19pt; }
+.cv-head p { margin: 3pt 0; }
+.cv h2 { font-size: 12pt; margin: 7pt 0 3pt; padding-bottom: 1pt; break-after: avoid; }
+ul { margin: 0; }
+li { display: flex; margin: 3pt 0; break-inside: avoid; }
+.date { flex-basis: 89pt; font-size: 8.5pt; padding: .1em 0 0; }
+li p { margin-top: .5pt; }
+:lang(zh) .cv main { font-size: 10pt; line-height: 1.33; }
+:lang(zh) li { margin: 3.5pt 0; }

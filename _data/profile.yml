@@ -1,0 +1,153 @@
+# Each item has matching English and Simplified Chinese text.
+en:
+  name: Xinhan Zhao
+  alternate: 赵信涵
+  school: School of Mathematics
+  institution: Southeast University
+  city: Nanjing, China
+  home: Home
+  cv: CV
+  open_cv: View full CV
+  print: Print / Save PDF
+  mode: Toggle dark mode
+  menu: Main navigation
+  skip: Skip to content
+  sitemap: Sitemap
+  education: Education
+  planned: Planned
+  research: Research interests
+  beyond: Beyond mathematics
+  intro: I study Information and Computing Science in the Strong Foundation Program at Southeast University, with a minor in Philosophy. In fall 2025, I spent a semester at the University of California, Berkeley through the Berkeley International Study Program (BISP).
+  question: How can we distinguish a weak vessel echo from the reflections of nearby waves?
+  thesis: For my undergraduate thesis, I use shore-based radar data to study this question. I compare echoes at vessel positions indicated by the Automatic Identification System (AIS) with the surrounding sea clutter. I’m investigating whether fractional derivatives can make weak echoes easier to detect and how long the clutter remains correlated across scans.
+  interests: I’m also interested in numerical methods for differential equations, especially finite element methods, and in inverse problems.
+  service: I’m a Level 2 football referee. In 2025, I volunteered at the Nanjing–Suzhou match in the Jiangsu Football City League. In 2026, I served as a volunteer liaison for the Chilean delegation at the 8th APEC Human Resources Development Ministerial Meeting in Nanjing.
+zh:
+  name: 赵信涵
+  alternate: Xinhan Zhao
+  school: 数学学院
+  institution: 东南大学
+  city: 中国南京
+  home: 首页
+  cv: 个人简历
+  open_cv: 查看完整简历
+  print: 打印或保存为 PDF
+  mode: 切换深色模式
+  menu: 主导航
+  skip: 跳至正文
+  sitemap: 网站地图
+  education: 教育经历
+  planned: 计划
+  research: 研究兴趣
+  beyond: 数学之外
+  intro: 我是东南大学数学学院信息与计算科学专业强基班本科生，辅修哲学。2025 年秋季，我通过伯克利国际学习项目（BISP），赴加州大学伯克利分校交换学习一学期。
+  question: 怎样才能从附近海浪的反射信号中分辨出微弱的船舶回波？
+  thesis: 我的本科毕业论文围绕这个问题展开。我利用船舶自动识别系统（AIS）提供的位置，在岸基雷达图上比较船舶附近的回波与周围的海杂波。我想知道，分数阶微分能否让微弱的船舶回波更容易被检测到，以及多圈扫描之间的海杂波相关性能持续多久。
+  interests: 我也对反问题和微分方程数值解法感兴趣，尤其关注有限元方法。
+  service: 我是国家二级足球裁判员。2025 年，我在江苏省城市足球联赛南京队对阵苏州队的比赛中担任志愿者。2026 年，我在南京举行的第八届亚太经合组织（APEC）人力资源开发部长级会议上担任智利代表团志愿联络员。
+
+education:
+  - date: "2023–2027"
+    en: Southeast University · School of Mathematics
+    zh: 东南大学数学学院
+    detail:
+      en: B.S. in Information and Computing Science (expected 2027), Strong Foundation Program. Minor in Philosophy. Coursework includes Numerical Analysis (Honors) and Numerical Methods for Differential Equations.
+      zh: 信息与计算科学专业（强基计划），辅修哲学，预计 2027 年获理学学士学位。主要课程包括数值分析（荣誉）与微分方程数值解。
+  - date: "2026.07"
+    en: International Organizations Summer Study Program
+    zh: 国际组织暑期研学项目
+    detail:
+      en: Southeast University summer program in Rome and Vatican City.
+      zh: 参加东南大学组织的暑期研学，赴罗马及梵蒂冈学习交流。
+  - date: "2025.08–2025.12"
+    en: University of California, Berkeley Extension
+    zh: 加州大学伯克利分校继续教育学院
+    detail:
+      en: Exchange semester, Berkeley International Study Program (BISP). Discrete Mathematics (MATH XB55), Introduction to Partial Differential Equations (MATH XB126) and Stochastic Processes (STAT XB150).
+      zh: 参加伯克利国际学习项目（BISP），交换一学期。修读离散数学（MATH XB55）、偏微分方程导论（MATH XB126）与随机过程（STAT XB150）。
+
+sections:
+  - id: research
+    en: Research
+    zh: 科研经历
+    entries:
+      - date: {en: In progress, zh: 进行中}
+        en: Applications of Fractional Calculus to Vessel Detection Using Shore-Based Radar
+        zh: 分数阶微积分在岸基雷达船舶检测中的应用研究
+        detail:
+          en: Undergraduate thesis. I use AIS annotations to assess weak echo enhancement, study how to suppress sea clutter and examine long-range dependence across radar scans.
+          zh: 本科毕业论文。利用船舶自动识别系统（AIS）标注评估弱目标回波增强效果，研究海杂波抑制方法，并分析多圈扫描中海杂波的长记忆性。
+      - date: "2025"
+        en: A fractional-order extreme learning machine for traffic flow prediction
+        zh: 新型分数阶极限学习机算法及其在交通流预测中的应用
+        detail:
+          en: Completed a yearlong university-level Student Research Training Program (SRTP) project at Southeast University.
+          zh: 东南大学学生科研训练计划（SRTP）校级项目，研究周期一年，已结项。
+  - id: coursework
+    en: Course projects
+    zh: 课程项目
+    entries:
+      - en: Online learning networks and dropout prediction
+        zh: 慕课学习网络与退课预测
+        detail:
+          en: Built a bipartite network of learners and course activities in Python. Compared participation patterns using degree distributions, communities and changes in the network over time.
+          zh: 用 Python 构建学习者与课程活动的二部网络，通过度分布、社群结构和网络随时间的变化，比较不同学习者的参与模式。
+      - en: Multistability in competitive neural networks
+        zh: 竞争神经网络的多稳定性
+        detail:
+          en: Studied how piecewise-linear saturating activation functions affect the coexistence of stable equilibria.
+          zh: 研究分段线性饱和激活函数如何影响多个稳定平衡点的共存。
+  - id: honors
+    en: Honors and scholarships
+    zh: 荣誉与奖学金
+    entries:
+      - date: "2025–26"
+        en: Class 71971 Scholarship in Basic Mathematics and the School of Mathematics’ “Zhishan” Award for Academic Progress
+        zh: 71971 班基础数学奖学金、数学学院“至善学子”（学业进步）
+      - date: "2025"
+        en: China Scholarship Council scholarship and first-tier Strong Foundation international exchange funding for UC Berkeley
+        zh: 国家留学基金委（CSC）奖学金、强基计划国际交流一等资助（伯克利交换）
+      - date: "2024–25, 2025–26"
+        en: Strong Foundation Scholarship (third prize) and Award for Outstanding Social Service
+        zh: 强基计划专项奖学金（三等奖）、单项奖（社会工作优秀奖）
+      - date: "2023–24, 2025–26"
+        en: Outstanding Student, Southeast University
+        zh: 东南大学三好学生
+      - date: "2024"
+        en: Third Prize, Mathematics Category A, Jiangsu preliminary round of the 16th Chinese Mathematics Competition
+        zh: 第十六届全国大学生数学竞赛江苏赛区预赛数学 A 类三等奖
+      - date: "2024"
+        en: National Third Prize, Category C, National English Competition for College Students
+        zh: 全国大学生英语竞赛 C 类全国三等奖
+      - date: "2023–24, 2024–25"
+        en: Southeast University competition awards for English and mathematics, respectively
+        zh: 东南大学学科竞赛奖（分别为英语竞赛、数学竞赛）
+      - date: "2023–24"
+        en: Strong Foundation Program Entrance Scholarship
+        zh: 强基计划新生奖学金
+  - id: service
+    en: Experience and service
+    zh: 实践与志愿服务
+    entries:
+      - date: "2026"
+        en: Volunteer liaison for Chile, 8th APEC Human Resources Development Ministerial Meeting, Nanjing
+        zh: 第八届亚太经合组织（APEC）人力资源开发部长级会议智利代表团志愿联络员，南京
+      - date: "2026"
+        en: High school outreach team leader, Southeast University undergraduate admissions in Nanjing
+        zh: 东南大学本科招生南京招生组中学组组长
+      - date: "2025"
+        en: Match volunteer, Nanjing vs. Suzhou, Jiangsu Football City League
+        zh: 江苏省城市足球联赛南京队对阵苏州队比赛志愿者
+      - date: "2024–25"
+        en: Southeast University Network and Information Center. Helped develop low-code applications, test workflows and write user guides.
+        zh: 东南大学网络与信息中心，参与低代码应用开发、流程测试和用户操作文档编写。
+  - id: skills
+    en: Skills and qualifications
+    zh: 技能与资格
+    entries:
+      - en: Python, C++, MATLAB, LaTeX
+        zh: Python、C++、MATLAB、LaTeX
+      - en: Chinese (native), English and Spanish
+        zh: 中文（母语）、英语、西班牙语
+      - en: Level 2 football referee
+        zh: 国家二级足球裁判员
